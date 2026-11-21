@@ -10,7 +10,7 @@ The team built Mira for the SMU run of the [Young Talent Programme for AI in Fin
 - [Play Review the Finding](https://neonat.github.io/mira-smu-ytp-aif-2026/). In three fictional Hong Kong cases, compare a draft with a source excerpt and a date cutoff. Choose **Approve**, **Send back**, or **Escalate** to see the suggested decision and reasoning. The game keeps your decisions in the browser session.
 - [Inspect the 18-publication research sample](https://huggingface.co/datasets/natsim/mira-hong-kong-aml-cft) or [download the final presentation](slides/mira-final-presentation.pptx?raw=true). The deck's QR code points to the original ChatGPT demo.
 
-## From publication to report
+## Research workflow and technology stack
 
 The analyst chooses jurisdictions, approved sources, and a reporting period in the Streamlit console. The default **Prepared archive report** uses completed evidence snapshots. If a selected source is refreshing, the request waits. A reviewer can see which included facts still need human review in both the console and the downloaded HTML.
 
