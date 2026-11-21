@@ -1,4 +1,4 @@
-# Mira | Research for bank internal auditors
+# Mira | AI-assisted research for bank internal auditors
 
 An auditor investigating changes to Hong Kong's rules on anti-money laundering and countering the financing of terrorism (AML/CFT) needs to know which publication supports each finding. Mira prepares a draft from approved sources, links individual claims to their evidence, and leaves the decision to accept, amend, or reject them with the reviewer.
 
@@ -14,7 +14,7 @@ The team built Mira for the SMU run of the [Young Talent Programme for AI in Fin
 
 The analyst chooses jurisdictions, approved sources, and a reporting period in the Streamlit console. The default **Prepared archive report** uses completed evidence snapshots. If a selected source is refreshing, the request waits. A reviewer can see which included facts still need human review in both the console and the downloaded HTML.
 
-**Full research** can acquire new material. A Python worker coordinates discovery, extraction, analysis, and verification within the run's document, time, token, and spending limits. Exa can help discover publications, and Playwright can acquire permitted dynamic pages. Pydantic contracts define the records exchanged between stages. The worker checks exact quotations and numeric details against the saved passages, then records semantic verification and corroboration separately.
+**Full research** can acquire new material. A Python worker coordinates discovery, extraction, analysis, and verification within the run's document, time, token, and spending limits. Exa can help discover publications, and Playwright can acquire permitted dynamic pages. Pydantic contracts define the records exchanged between stages. Anthropic and OpenAI clients return structured outputs for planning, source analysis, verification, and writing. Role-level configuration lets the workflow use either provider without changing the evidence contracts. The worker checks exact quotations and numeric details against the saved passages, then records semantic verification and corroboration separately.
 
 Supabase Auth controls workspace access. PostgreSQL stores permitted source text, passages, findings, and review history. The writer selects and orders findings, and Python renders their saved wording and source links. A reviewed version freezes the evidence and reviewer decisions behind it. An experimental pgvector index adds semantic retrieval over eligible passages. The [archive comparison](eval/evidence/2026-11-10-archive-hybrid-validation.md) explains which searches changed and where usefulness still needs evaluation.
 
